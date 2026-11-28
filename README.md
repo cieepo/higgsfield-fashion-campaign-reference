@@ -1,6 +1,8 @@
 # Higgsfield fashion campaign reference
 
-Privatny zestaw materiałów roboczych z analizy filmu referencyjnego. Zawiera film źródłowy, pełny opis jego przebiegu, transkrypcję, kadry poglądowe, listę potrzebnych materiałów marki oraz gotowy prompt dla Claude z Higgsfield MCP.
+**Made by cieepo** — this credit identifies the creator/curator of this analysis and workflow pack. It does not claim authorship of the reference video itself.
+
+Zestaw materiałów roboczych z analizy filmu referencyjnego. Zawiera film źródłowy, pełny opis jego przebiegu, transkrypcję, kadry poglądowe, listę potrzebnych materiałów marki oraz gotowy prompt dla Claude z Higgsfield MCP.
 
 ## Zawartość
 
@@ -23,7 +25,7 @@ Privatny zestaw materiałów roboczych z analizy filmu referencyjnego. Zawiera f
 
 ## Prywatność i prawa do materiałów
 
-Repozytorium ma być prywatne. Zawiera pełny film referencyjny i kadry wycięte z tego filmu; nie zmieniaj repozytorium na publiczne ani nie rozpowszechniaj tych materiałów bez odpowiednich praw. Własną kampanię opieraj na produktach, znakach i materiałach, do których masz prawa. Przenoś ogólne rozwiązania montażowe i produkcyjne, a nie cudze logo, konkretną kampanię ani dokładny scenariusz.
+Repozytorium zawiera pełny film referencyjny i kadry wycięte z tego filmu. Przed publicznym udostępnieniem tych plików upewnij się, że masz do tego prawa lub zgodę. Oznaczenie „Made by cieepo” dotyczy analizy i materiałów roboczych w repozytorium, nie autorstwa filmu referencyjnego. Własną kampanię opieraj na produktach, znakach i materiałach, do których masz prawa. Przenoś ogólne rozwiązania montażowe i produkcyjne, a nie cudze logo, konkretną kampanię ani dokładny scenariusz.
 
 ## Ograniczenia interpretacji
 
