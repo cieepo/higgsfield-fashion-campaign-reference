@@ -1,0 +1,22 @@
+{
+  "source_filename": "ssstik.io_1795868508171.mp4",
+  "repository_filename": "reference.mp4",
+  "duration_seconds": 65.133333,
+  "video": {
+    "codec": "H.264",
+    "width": 576,
+    "height": 1024,
+    "frame_rate": "30/1",
+    "estimated_frame_count": 1954
+  },
+  "audio": {
+    "codec": "AAC",
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "layout": "stereo",
+    "duration_seconds": 65.107007
+  },
+  "file_size_bytes": 6789552,
+  "sha256": "41A7D48E81F236529CF18C087730D01B8F08900448E04938FCC90BDFD1EF05A4",
+  "analysis_note": "The timeline groups repeated frames into meaningful shots; contact sheets sample the full video at two frames per second."
+}

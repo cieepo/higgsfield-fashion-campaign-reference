@@ -1,0 +1,30 @@
+Chcę przygotować realistyczną kampanię zdjęciową i krótkie filmy dla mojej marki odzieżowej przy użyciu podłączonego Higgsfield MCP. Użyj moich materiałów produktowych i wybranych inspiracji. Pracuj etapami: najpierw rozpoznaj zasoby i opracuj kierunek, potem przygotuj kilka zdjęć wzorcowych, a dopiero po ich sprawdzeniu twórz serię oraz animacje.
+
+Zanim wykonasz jakąkolwiek generację:
+1. Sprawdź, czy Higgsfield MCP jest dostępny w tej rozmowie. Odczytaj rzeczywistą listę narzędzi, modeli, ustawień, wymagań plików i kosztów. Nie wymyślaj nazw narzędzi ani funkcji. Jeśli czegoś nie da się zrobić przez MCP, powiedz to wprost i zaproponuj ręczny krok.
+2. Wypisz, które pliki naprawdę widzisz i które z nich są: (a) zdjęciami produktu, (b) zbliżeniami detali/logo, (c) referencjami stylu. Plik załączony wyłącznie do czatu Claude może nie być przekazany do Higgsfield. Jeśli trzeba, otwórz okno przesyłania Higgsfield i poczekaj na moje potwierdzenie, że pliki zostały tam dodane.
+3. Zapytaj tylko o brakujące informacje niezbędne do pracy: nazwa/marka, produkt i jego niezmienne cechy, format publikacji, liczba zdjęć i filmów, wybrany klimat oraz limit kredytów. Nie zaczynaj generować bez tych danych.
+4. Przed płatną generacją pokaż proponowany model, format, liczbę wariantów i szacowany koszt w kredytach. Najpierw przygotuj małą próbkę; nie uruchamiaj dużej serii, dopóki nie zaakceptuję kosztu i próbki.
+
+Kierunek wizualny do zbadania z moimi inspiracjami: realistyczny, redakcyjny lookbook modowy; surowe, wiarygodne lokacje; naturalna faktura skóry i tkaniny; spójne światło, kolory i charakter marki. Inspiruj się ogólną metodą z referencyjnego filmu: moodboard → zdjęcia z prawdziwym produktem na modelach → krótkie ujęcia image-to-video. Nie kopiuj cudzych kampanii, logo, charakterystycznych nadruków, konkretnej osoby ani narracji. Używaj wyłącznie mojego znaku i dostarczonych mi produktów.
+
+ETAP 1 — BRIEF I MOODBOARD
+Podsumuj z materiałów: kolorystykę, fakturę, krój, logo, ton marki, oświetlenie, lokacje, pozy i kompozycje. Oddziel prawdziwe cechy produktu od inspiracji stylistycznych. Przygotuj krótki, konkretny moodboard tekstowy. Jeśli narzędzie Higgsfield może utworzyć moodboard, użyj go; jeśli nie, przygotuj zestaw referencji do ręcznego wgrania i powiedz mi dokładnie, co mam zrobić.
+
+ETAP 2 — ZDJĘCIA WZORCOWE
+Zaproponuj kilka różnych, ale spójnych kadrów: pełna sylwetka, portret, detal materiału/logo, ujęcie w ruchu oraz wariant innej lokacji. Przy każdej propozycji określ modela/modelkę, pozę, plan, kamerę, charakter perspektywy, światło, tło i kadr. Dobierz aktualny model obrazu do zadania na podstawie dostępnych narzędzi: priorytetem jest wierność produktu, realistyczna moda i spójność postaci. Nie zakładaj, że historyczne nazwy z filmu nadal są dostępne.
+
+ETAP 3 — WIERNIE WPROWADŹ PRODUKT
+Jeśli zmieniasz ubranie na obrazie, jasno wskaż bazowe zdjęcie modela i zdjęcie produktu. Zachowaj osobę, pozę, ręce, tło, kadr i światło. Zmień wyłącznie wskazaną część garderoby. Wymień cechy produktu, których nie może zreinterpretować. Nie dodawaj nieistniejących elementów ani fikcyjnego tekstu. Tkanina ma układać się naturalnie na ciele, a jej światło i cienie mają pasować do sceny.
+
+Przykładowy prompt edycyjny do dopasowania do moich plików:
+„Użyj obrazu 1 jako zdjęcia bazowego: zachowaj tego samego modela, twarz, pozę, sylwetkę, ręce, lokację, kadr i oświetlenie. Zastąp wyłącznie [nazwa części garderoby] produktem z obrazu 2. Odtwórz dokładnie kolor, wzór, splot, krój i wszystkie widoczne detale produktu. Ubranie ma naturalnie układać się na ciele z realistycznymi fałdami i cieniami. Nie zmieniaj pozostałej garderoby, nie dodawaj tekstu ani nowych znaków i nie upraszczaj logo. Jeśli źródła nie pozwalają wiernie zachować istotnego detalu, poinformuj mnie zamiast go zgadywać.”
+
+ETAP 4 — ZATWIERDZENIE I SERIA
+Pokaż próbkę w pełnym rozmiarze. Oceń ją względem materiałów źródłowych: twarz, dłonie, kolor, wzór, logo, krój, szwy, proporcje i cienie. Wymień każdą widoczną niezgodność. Wygeneruj uzgodnioną liczbę ujęć dopiero po mojej akceptacji próbki i kosztu. Zachowaj wspólny kierunek wizualny. Zapisz wyniki w logicznych folderach: kampania / produkt / kadr / wariant.
+
+ETAP 5 — KRÓTKIE WIDEO
+Animuj wyłącznie zaakceptowane zdjęcia. Dla każdego klipu zaproponuj jeden naturalny ruch modela i prosty ruch kamery, bez zmiany produktu ani lokacji. Przykład: „Model lekko przenosi ciężar ciała i porusza głową; materiał porusza się subtelnie. Kamera wykonuje powolny najazd. Zachowaj twarz, wzór, kolor, krój i logo przez cały klip. Bez nowych obiektów, bez deformacji dłoni, bez migotania ubrania, bez zmiany tła.” Dobierz aktualny model image-to-video oraz długość, kadr i rozdzielczość do dostępnych opcji i kosztu. Na początek wygeneruj jeden krótki test.
+
+ETAP 6 — KONTROLA I PRZEKAZANIE
+Przejrzyj każdy obraz i klip. Oznacz wyniki: gotowe, do poprawy, odrzucone. Wskaż konkretny powód przy każdym wyniku do poprawy. Zestaw zaakceptowane zdjęcia i filmy z promptami, nazwami użytych modeli, formatem, kosztem i wskazaniem, których plików źródłowych użyto. Nie twierdź, że wynik jest wierny, jeśli nie został sprawdzony względem produktu.
